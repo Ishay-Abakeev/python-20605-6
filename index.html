@@ -165,14 +165,12 @@
           <strong class="text-emerald-800 dark:text-emerald-300">חינם כאן:</strong> סיכום מלא, תרגול, כרטיסיות ו-4 שיעורי צפייה.
           <strong class="text-emerald-800 dark:text-emerald-300">בתשלום:</strong> הקורס המוקלט המלא — כל הפרקים בווידאו, למטה בעמוד.
         </p>
-        <!-- Journey -->
-        <ol class="flex flex-wrap items-center justify-center gap-x-5 gap-y-2 mt-6 text-sm font-semibold text-slate-700 dark:text-slate-200">
-          <li class="flex items-center gap-2"><span class="step-num">1</span> סיכום ותרגול חינם</li>
-          <li aria-hidden="true" class="text-emerald-600">←</li>
-          <li class="flex items-center gap-2"><span class="step-num">2</span> צפייה בחינם</li>
-          <li aria-hidden="true" class="text-emerald-600">←</li>
-          <li class="flex items-center gap-2"><span class="step-num">3</span> קורס מלא בתשלום</li>
-        </ol>
+        <!-- Options -->
+        <ul class="flex flex-wrap items-center justify-center gap-x-5 gap-y-2 mt-6 text-sm font-semibold text-slate-700 dark:text-slate-200">
+          <li class="flex items-center gap-2">סיכום ותרגול חינם</li>
+          <li class="flex items-center gap-2">צפייה בחינם</li>
+          <li class="flex items-center gap-2">קורס מלא בתשלום</li>
+        </ul>
       </div>
 
       <!-- Progress (slim) -->
@@ -185,9 +183,9 @@
         <button type="button" id="openResetBtn" class="text-xs font-medium text-slate-400 hover:text-rose-600 dark:hover:text-rose-400 transition whitespace-nowrap">איפוס</button>
       </div>
 
-      <!-- Step 1: three learning actions -->
+      <!-- Learning actions -->
       <div>
-        <h2 class="text-2xl sm:text-3xl font-extrabold dark:text-white mb-4 flex items-center gap-3"><span class="step-num">1</span> לומדים כאן, חינם</h2>
+        <h2 class="text-2xl sm:text-3xl font-extrabold dark:text-white mb-4 flex items-center gap-3">לומדים כאן, חינם</h2>
         <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
           <button type="button" data-nav="summary" class="action-card card text-right p-6 flex flex-col justify-between transition">
             <div>
@@ -216,9 +214,9 @@
         </div>
       </div>
 
-      <!-- Step 2: free taste lessons -->
+      <!-- Free taste lessons -->
       <div id="taste-videos" class="scroll-mt-24">
-        <h2 class="text-2xl sm:text-3xl font-extrabold dark:text-white mb-4 flex items-center gap-3"><span class="step-num">2</span> צופים בחינם</h2>
+        <h2 class="text-2xl sm:text-3xl font-extrabold dark:text-white mb-4 flex items-center gap-3">צופים בחינם</h2>
         <div class="card p-5 sm:p-6">
           <h3 class="text-lg sm:text-xl font-extrabold text-slate-900 dark:text-white mb-1">4 שיעורים פתוחים לצפייה ישירה</h3>
           <p class="text-sm text-slate-500 dark:text-slate-400 mb-4">סוגי משתנים · הזחה ותנאים · Slicing · יעילות וסיבוכיות</p>
@@ -228,18 +226,18 @@
               <div class="aspect-video w-full rounded-xl overflow-hidden bg-slate-900 border border-slate-200 dark:border-slate-700">
                 <iframe id="sampleVideoFrame" class="w-full h-full" allow="autoplay; fullscreen" title="שיעור טעימה מקורס פייתון"></iframe>
               </div>
-              <div class="flex items-center justify-between mt-2 text-xs text-slate-500 dark:text-slate-400">
+              <div class="flex flex-wrap items-center justify-between gap-2 mt-3 text-sm text-slate-500 dark:text-slate-400">
                 <span id="sampleVideoCaption"></span>
-                <a id="sampleVideoExternal" href="#" target="_blank" rel="noopener noreferrer" class="text-emerald-700 dark:text-emerald-400 hover:underline">פתיחה בחלון מלא ב-Drive ↗</a>
+                <a id="sampleVideoExternal" href="#" target="_blank" rel="noopener noreferrer" class="shrink-0 text-sm font-extrabold text-emerald-700 dark:text-emerald-300 hover:underline">לא מתנגן? פתחו ב-Drive ↗</a>
               </div>
             </div>
           </div>
         </div>
       </div>
 
-      <!-- Step 3: the ONE full-course card (only place with price) -->
+      <!-- The ONE full-course card (only place with price) -->
       <div id="full-course" class="scroll-mt-24">
-        <h2 class="text-2xl sm:text-3xl font-extrabold dark:text-white mb-4 flex items-center gap-3"><span class="step-num">3</span> הקורס המלא</h2>
+        <h2 class="text-2xl sm:text-3xl font-extrabold dark:text-white mb-4 flex items-center gap-3">הקורס המלא</h2>
         <div class="card p-6 sm:p-8" style="border:2px solid #a7f3d0">
           <div class="flex flex-wrap items-start justify-between gap-4 mb-5">
             <div class="max-w-2xl">
