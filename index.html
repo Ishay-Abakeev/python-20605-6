@@ -4,6 +4,15 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>תכנות וניתוח נתונים בשפת פייתון (20605 / 20606) · מרכז למידה חינמי | בדרך ל-100</title>
+  <link rel="canonical" href="https://ishay-abakeev.github.io/python-20605-6/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="he_IL" />
+  <meta property="og:title" content="תכנות וניתוח נתונים בשפת פייתון (20605 / 20606) · מרכז למידה חינמי | בדרך ל-100" />
+  <meta property="og:url" content="https://ishay-abakeev.github.io/python-20605-6/" />
+  <meta property="og:image" content="https://ishay-abakeev.github.io/courses/og-share.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
   <script src="https://cdn.tailwindcss.com/3.4.17"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -74,21 +83,19 @@
       <!-- Desktop Nav -->
       <nav class="hidden lg:flex items-center gap-0.5 xl:gap-1 text-xs xl:text-sm font-medium">
         <button type="button" data-nav="home" class="nav-btn whitespace-nowrap px-2.5 py-1.5 rounded-xl transition">ראשי</button>
-        <button type="button" data-nav="roadmap" class="nav-btn whitespace-nowrap px-2.5 py-1.5 rounded-xl transition">מפת הקורס</button>
         <button type="button" data-nav="summary" class="nav-btn whitespace-nowrap px-2.5 py-1.5 rounded-xl transition">הסיכום</button>
         <button type="button" data-nav="exams" class="nav-btn whitespace-nowrap px-2.5 py-1.5 rounded-xl transition">תרגול (50)</button>
         <button type="button" data-nav="flashcards" class="nav-btn whitespace-nowrap px-2.5 py-1.5 rounded-xl transition">כרטיסיות</button>
-        <button type="button" data-nav="downloads" class="nav-btn whitespace-nowrap px-2.5 py-1.5 rounded-xl transition">קבצים וקורס</button>
+        <button type="button" data-nav="downloads" class="nav-btn whitespace-nowrap px-2.5 py-1.5 rounded-xl transition">הקורס המלא</button>
       </nav>
 
       <!-- Utility Actions -->
       <div class="flex items-center gap-2">
-        <button type="button" id="openFormulaBtn" class="px-2.5 py-1.5 rounded-xl text-xs font-bold bg-amber-50 dark:bg-amber-950/50 text-amber-800 dark:text-amber-300 border border-amber-200/80 dark:border-amber-800/70 hover:bg-amber-100 dark:hover:bg-amber-900/60 transition">נוסחאות</button>
         <button type="button" id="openSearchBtn" class="hidden sm:inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-medium bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 hover:bg-slate-200 dark:hover:bg-slate-700 transition">
           <span>חיפוש</span>
           <kbd class="text-[10px] px-1.5 py-0.5 rounded bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 font-mono">Ctrl+K</kbd>
         </button>
-        <a href="https://ishay-abakeev.github.io/courses/" target="_blank" rel="noopener noreferrer" class="hidden md:inline-flex items-center gap-1 px-3 py-1.5 rounded-full text-xs font-semibold border border-emerald-200 dark:border-emerald-800 bg-emerald-50/80 dark:bg-emerald-950/50 text-emerald-700 dark:text-emerald-300 hover:bg-emerald-100 dark:hover:bg-emerald-900/60 transition whitespace-nowrap">
+        <a href="https://ishay-abakeev.github.io/courses/?course=python&src=freehub-python" target="_blank" rel="noopener noreferrer" class="hidden md:inline-flex items-center gap-1 px-3 py-1.5 rounded-full text-xs font-semibold border border-emerald-200 dark:border-emerald-800 bg-emerald-50/80 dark:bg-emerald-950/50 text-emerald-700 dark:text-emerald-300 hover:bg-emerald-100 dark:hover:bg-emerald-900/60 transition whitespace-nowrap">
           <span>קורס העזר המלא ↗</span>
         </a>
         <button type="button" id="themeToggleBtn" aria-label="מצב כהה/בהיר" class="p-2 rounded-xl border border-slate-200 dark:border-slate-700 hover:bg-slate-100 dark:hover:bg-slate-800 transition text-sm">🌙</button>
@@ -99,11 +106,10 @@
     <!-- Mobile Nav Drawer -->
     <div id="mobileNavDrawer" class="hidden lg:hidden border-t border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 px-4 py-3 space-y-1.5 text-sm">
       <button type="button" data-nav="home" class="mobile-nav-btn block w-full text-right px-3 py-2 rounded-xl">ראשי</button>
-      <button type="button" data-nav="roadmap" class="mobile-nav-btn block w-full text-right px-3 py-2 rounded-xl">מפת הקורס וסדר הלמידה</button>
       <button type="button" data-nav="summary" class="mobile-nav-btn block w-full text-right px-3 py-2 rounded-xl">הסיכום המלא (7 פרקים)</button>
       <button type="button" data-nav="exams" class="mobile-nav-btn block w-full text-right px-3 py-2 rounded-xl">מאגר תרגול (50 שאלות + סימולטור)</button>
       <button type="button" data-nav="flashcards" class="mobile-nav-btn block w-full text-right px-3 py-2 rounded-xl">כרטיסיות חזרה (100)</button>
-      <button type="button" data-nav="downloads" class="mobile-nav-btn block w-full text-right px-3 py-2 rounded-xl">קבצי PDF וקורס העזר</button>
+      <button type="button" data-nav="downloads" class="mobile-nav-btn block w-full text-right px-3 py-2 rounded-xl">הקורס המלא והדפסה</button>
       <button type="button" id="mobileSearchBtn" class="block w-full text-right px-3 py-2 rounded-xl text-slate-500">חיפוש מהיר באתר...</button>
     </div>
   </header>
@@ -121,7 +127,7 @@
           תכנות וניתוח נתונים בשפת פייתון
         </h1>
         <p class="text-sm sm:text-base text-slate-600 dark:text-slate-400 leading-relaxed">
-          מרכז למידה עצמאי, מסודר ושקט לבחינה: סיכום מלא ל-7 פרקים עם 9 מעבדות חיות (מעבדה בכל פרק!), מפת קורס וסדר למידה מומלץ, 50 שאלות תרגול מקוריות עם פתרונות קוד מלאים, סימולטור בחינה (4×25), 100 כרטיסיות חזרה ומדריך ל-6 עמודי העזר.
+          מרכז למידה עצמאי, מסודר ושקט לבחינה: סיכום מלא ל-7 פרקים עם 9 מעבדות חיות (מעבדה בכל פרק!), 50 שאלות תרגול מקוריות עם פתרונות קוד מלאים, סימולטור בחינה (4×25), 100 כרטיסיות חזרה ומדריך ל-6 עמודי העזר.
         </p>
       </div>
 
@@ -131,7 +137,7 @@
           <strong class="text-slate-900 dark:text-white">חשוב לדעת — האתר הזה הוא מרכז תרגול וסיכום חינמי, לא הקורס המלא:</strong>
           כאן זמינים בחינם הסיכום הכתוב, המעבדות, מאגר התרגול ו-3 שיעורי טעימה בלבד. <strong>קורס העזר המלא בווידאו</strong> (כל הפרקים מוסברים בעברית + קובץ 6 העמודים לבחינה) נמצא בנפרד.
         </div>
-        <a href="https://ishay-abakeev.github.io/courses/" target="_blank" rel="noopener noreferrer" class="shrink-0 inline-flex items-center justify-center gap-1 px-3.5 py-2 rounded-xl bg-white dark:bg-slate-800 border border-emerald-300 dark:border-emerald-700 text-emerald-700 dark:text-emerald-300 hover:bg-emerald-50 dark:hover:bg-emerald-950/50 text-xs font-bold transition whitespace-nowrap">
+        <a href="https://ishay-abakeev.github.io/courses/?course=python&src=freehub-python" target="_blank" rel="noopener noreferrer" class="shrink-0 inline-flex items-center justify-center gap-1 px-3.5 py-2 rounded-xl bg-white dark:bg-slate-800 border border-emerald-300 dark:border-emerald-700 text-emerald-700 dark:text-emerald-300 hover:bg-emerald-50 dark:hover:bg-emerald-950/50 text-xs font-bold transition whitespace-nowrap">
           <span>לקורס הווידאו המלא ↗</span>
         </a>
       </div>
@@ -144,34 +150,15 @@
             <span id="homeOverallPct" class="text-xs font-bold px-2.5 py-0.5 rounded-full bg-emerald-50 dark:bg-emerald-950/70 text-emerald-700 dark:text-emerald-300">0%</span>
           </div>
           <div class="flex items-center gap-2">
-            <button type="button" data-nav="roadmap" class="text-xs font-bold text-emerald-700 dark:text-emerald-400 hover:underline">מה לומדים ובאיזה סדר? למפת הקורס ←</button>
             <button type="button" id="openResetBtn" class="text-[11px] font-medium text-slate-400 hover:text-rose-600 dark:hover:text-rose-400 transition">איפוס</button>
           </div>
         </div>
         <div class="w-full h-2 rounded-full bg-slate-100 dark:bg-slate-800 overflow-hidden mb-3">
           <div id="homeOverallBar" class="h-full bg-emerald-600 rounded-full transition-all duration-500" style="width: 0%"></div>
         </div>
-        <div class="grid grid-cols-2 sm:grid-cols-4 gap-2 text-xs">
-          <button type="button" data-nav="summary" class="p-2.5 rounded-xl bg-slate-50 dark:bg-slate-800/60 hover:bg-emerald-50/70 dark:hover:bg-emerald-950/40 text-right transition">
-            <div class="text-slate-500 dark:text-slate-400">פרקים שנקראו</div>
-            <div id="statChapters" dir="ltr" class="inline-block font-extrabold text-slate-900 dark:text-white mt-0.5">0 / 7</div>
-          </button>
-          <button type="button" data-nav="exams" class="p-2.5 rounded-xl bg-slate-50 dark:bg-slate-800/60 hover:bg-emerald-50/70 dark:hover:bg-emerald-950/40 text-right transition">
-            <div class="text-slate-500 dark:text-slate-400">שאלות שנפתרו</div>
-            <div id="statQuestions" dir="ltr" class="inline-block font-extrabold text-slate-900 dark:text-white mt-0.5">0 / 50</div>
-          </button>
-          <button type="button" data-nav="flashcards" class="p-2.5 rounded-xl bg-slate-50 dark:bg-slate-800/60 hover:bg-emerald-50/70 dark:hover:bg-emerald-950/40 text-right transition">
-            <div class="text-slate-500 dark:text-slate-400">כרטיסיות בשליטה</div>
-            <div id="statCards" dir="ltr" class="inline-block font-extrabold text-slate-900 dark:text-white mt-0.5">0 / 100</div>
-          </button>
-          <div class="p-2.5 rounded-xl bg-slate-50 dark:bg-slate-800/60 text-right">
-            <div class="text-slate-500 dark:text-slate-400">מפת 7 השלבים</div>
-            <div id="statPlan" dir="ltr" class="inline-block font-extrabold text-slate-900 dark:text-white mt-0.5">0 / 7</div>
-          </div>
-        </div>
       </div>
 
-      <!-- 4 Primary Cards -->
+      <!-- 3 Primary Actions -->
       <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
         <button type="button" data-nav="summary" class="text-right group rounded-2xl bg-white dark:bg-slate-900 border-2 border-emerald-200/90 dark:border-emerald-800/80 hover:border-emerald-500 p-6 shadow-xs hover:shadow-md transition flex flex-col justify-between">
           <div>
@@ -223,23 +210,6 @@
             <span class="group-hover:-translate-x-1 transition-transform">←</span>
           </div>
         </button>
-
-        <button type="button" data-nav="downloads" class="text-right group rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 hover:border-indigo-500 p-6 shadow-xs hover:shadow-md transition flex flex-col justify-between">
-          <div>
-            <div class="flex items-center justify-between mb-3">
-              <span class="w-10 h-10 rounded-xl bg-indigo-50 dark:bg-indigo-950/60 text-indigo-700 dark:text-indigo-300 flex items-center justify-center text-lg font-bold">⬇️</span>
-              <span class="text-xs font-medium px-2.5 py-1 rounded-full bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300">PDF + וידאו</span>
-            </div>
-            <h2 class="text-xl font-bold text-slate-900 dark:text-white mb-2 group-hover:text-indigo-700 dark:group-hover:text-indigo-400 transition">חוברת PDF להורדה וקורס העזר</h2>
-            <p class="text-sm text-slate-600 dark:text-slate-400 leading-relaxed mb-5">
-              חוברת הסיכום המעוצבת של ישי (21 עמודים להדפסה), הדפסה נקייה של סיכום 7 הפרקים, ופרטים על קורס הווידאו המלא וקובץ 6 העמודים לבחינה.
-            </p>
-          </div>
-          <div class="flex items-center justify-between text-sm font-semibold text-indigo-700 dark:text-indigo-400 pt-3 border-t border-slate-100 dark:border-slate-800">
-            <span>לקבצים ולקורס המלא</span>
-            <span class="group-hover:-translate-x-1 transition-transform">←</span>
-          </div>
-        </button>
       </div>
 
       <!-- Readiness Diagnostic Banner -->
@@ -262,7 +232,7 @@
             <h3 class="text-lg sm:text-xl font-extrabold text-slate-900 dark:text-white">3 שיעורי טעימה פתוחים לצפייה ישירה</h3>
             <p class="text-xs text-slate-500 dark:text-slate-400 mt-0.5">2 שיעורים מפרק 1 (יסודות ו-Slicing) + שיעור מבוא מפרק היעילות והסיבוכיות</p>
           </div>
-          <a href="https://ishay-abakeev.github.io/courses/" target="_blank" rel="noopener noreferrer" class="text-xs font-semibold text-emerald-700 dark:text-emerald-400 hover:underline">לכל שיעורי קורס העזר ↗</a>
+          <a href="https://ishay-abakeev.github.io/courses/?course=python&src=freehub-python" target="_blank" rel="noopener noreferrer" class="text-xs font-semibold text-emerald-700 dark:text-emerald-400 hover:underline">לכל שיעורי קורס העזר ↗</a>
         </div>
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-4 items-start">
           <div class="lg:col-span-4 space-y-2" id="sampleVideoList"></div>
@@ -291,102 +261,6 @@
       </div>
     </section>
 
-    <!-- ==================== VIEW: ROADMAP (COURSE OVERVIEW & ORDER) ==================== -->
-    <section id="view-roadmap" class="view-section hidden space-y-6">
-      <div class="flex flex-wrap items-center justify-between gap-3">
-        <div>
-          <span class="text-xs font-bold text-emerald-700 dark:text-emerald-400">מדריך פתיחה לקורס 20605 / 20606</span>
-          <h1 class="text-2xl sm:text-3xl font-extrabold text-slate-900 dark:text-white mt-0.5">מפת הקורס וסדר הלמידה המומלץ</h1>
-          <p class="text-xs sm:text-sm text-slate-500 dark:text-slate-400 mt-1">מה בדיוק עומדים ללמוד, מאיפה מתחילים, כמה שווה כל נושא בבחינה ואיך עוברים שלב אחר שלב.</p>
-        </div>
-        <button type="button" data-nav="summary" class="px-4 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold transition shadow-xs">
-          להתחיל מפרק 1 ←
-        </button>
-      </div>
-
-      <!-- 3 Big-Picture Pillars -->
-      <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
-        <div class="rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 p-5">
-          <div class="text-xs font-bold text-emerald-700 dark:text-emerald-400 mb-1">שלב א׳ · פרקים 1–4</div>
-          <h2 class="text-base font-extrabold text-slate-900 dark:text-white mb-1.5">יסודות השפה וארגז הכלים</h2>
-          <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
-            טיפוסים, פעולות חשבון, Slicing, מבני נתונים (list, dict, tuple, set), תנאים, לולאות, פונקציות, מטריצות וחריגות. אלו היסודות שבלעדיהם אי אפשר לפתור אף שאלה בבחינה.
-          </p>
-        </div>
-        <div class="rounded-2xl bg-white dark:bg-slate-900 border border-emerald-200/80 dark:border-emerald-800/70 p-5">
-          <div class="text-xs font-bold text-navy-700 dark:text-sky-400 mb-1">שלב ב׳ · פרקים 5–7</div>
-          <h2 class="text-base font-extrabold text-slate-900 dark:text-white mb-1.5">ליבת הבחינה (4×25 = 100)</h2>
-          <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
-            כאן יושבות רוב הנקודות בבחינה: יעילות וסיבוכיות Big-O (חיפוש בינארי ושני מצביעים), רקורסיה ללא לולאות, ותכנות מונחה עצמים (מחלקות, ירושה ו-super()).
-          </p>
-        </div>
-        <div class="rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 p-5">
-          <div class="text-xs font-bold text-purple-700 dark:text-purple-400 mb-1">שלב ג׳ · ממ״ן 15 + הבחינה</div>
-          <h2 class="text-base font-extrabold text-slate-900 dark:text-white mb-1.5">ניתוח נתונים ו-6 עמודי עזר</h2>
-          <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
-            עבודה מעשית עם NumPy ו-Pandas לניתוח טבלאות (ממ״ן 15), ובניית קובץ עזר ממוקד של 6 עמודים בדיוק בהתאם לכללי הבחינה.
-          </p>
-        </div>
-      </div>
-
-      <!-- Recommended Step-by-Step Order (Dynamic 1 -> 7) -->
-      <div class="rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 p-5 sm:p-6">
-        <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
-          <div>
-            <h2 class="text-lg sm:text-xl font-extrabold text-slate-900 dark:text-white">סדר הלמידה המומלץ (שלב 1 → שלב 7)</h2>
-            <p class="text-xs text-slate-500 dark:text-slate-400 mt-0.5">הסדר בנוי כך שכל פרק נשען על הקודם. לחצו בכל שלב לקפיצה ישירה לפרק או לסט התרגול התואם.</p>
-          </div>
-          <span id="roadmapDoneBadge" class="text-xs font-bold px-3 py-1 rounded-full bg-emerald-50 dark:bg-emerald-950/70 text-emerald-700 dark:text-emerald-300">0 / 7 שלבים הושלמו</span>
-        </div>
-        <div id="roadmapStepsList" class="space-y-3"></div>
-      </div>
-
-      <!-- Exam Structure 4x25 + Study Formula -->
-      <div class="grid grid-cols-1 lg:grid-cols-12 gap-5">
-        <div class="lg:col-span-7 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 p-5 sm:p-6">
-          <h2 class="text-lg font-extrabold text-slate-900 dark:text-white mb-3">איך בנויה הבחינה? (3 שעות · 4 שאלות × 25 נק׳)</h2>
-          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs sm:text-sm">
-            <div class="p-3.5 rounded-xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200/80 dark:border-slate-700">
-              <div class="font-extrabold text-emerald-700 dark:text-emerald-400">שאלה 1 · 25 נק׳</div>
-              <div class="font-bold text-slate-900 dark:text-white mt-0.5">מטריצות, לולאות ומעקב קוד</div>
-              <p class="text-xs text-slate-600 dark:text-slate-400 mt-1">אלכסונים, שכנים, רשימות דו-ממדיות ומניעת חריגות אינדקס (פרקים 1–4).</p>
-            </div>
-            <div class="p-3.5 rounded-xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200/80 dark:border-slate-700">
-              <div class="font-extrabold text-emerald-700 dark:text-emerald-400">שאלה 2 · 25 נק׳</div>
-              <div class="font-bold text-slate-900 dark:text-white mt-0.5">יעילות וסיבוכיות Big-O</div>
-              <p class="text-xs text-slate-600 dark:text-slate-400 mt-1">חיפוש בינארי O(log n), שני מצביעים או חלון הזזה O(n) וניתוח סיבוכיות (פרק 5).</p>
-            </div>
-            <div class="p-3.5 rounded-xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200/80 dark:border-slate-700">
-              <div class="font-extrabold text-emerald-700 dark:text-emerald-400">שאלה 3 · 25 נק׳</div>
-              <div class="font-bold text-slate-900 dark:text-white mt-0.5">רקורסיה (ללא לולאות)</div>
-              <p class="text-xs text-slate-600 dark:text-slate-400 mt-1">פתרון רקורסיבי נקי, תנאי עצירה, אינדקסים במקום Slicing ו-Backtracking (פרק 6).</p>
-            </div>
-            <div class="p-3.5 rounded-xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200/80 dark:border-slate-700">
-              <div class="font-extrabold text-emerald-700 dark:text-emerald-400">שאלה 4 · 25 נק׳</div>
-              <div class="font-bold text-slate-900 dark:text-white mt-0.5">מחלקות ו-OOP</div>
-              <p class="text-xs text-slate-600 dark:text-slate-400 mt-1">בניית מחלקות, ירושה, super(), מתודות מיוחדות ופולימורפיזם (פרק 7).</p>
-            </div>
-          </div>
-        </div>
-
-        <div class="lg:col-span-5 rounded-2xl bg-emerald-50/70 dark:bg-emerald-950/30 border border-emerald-200/80 dark:border-emerald-800/70 p-5 sm:p-6 flex flex-col justify-between">
-          <div>
-            <div class="text-xs font-bold text-emerald-700 dark:text-emerald-400 mb-1">שיטת הלמידה המומלצת</div>
-            <h2 class="text-lg font-extrabold text-slate-900 dark:text-white mb-3">איך לשלב הכול חכם עד הבחינה?</h2>
-            <ol class="space-y-2.5 text-xs sm:text-sm text-slate-700 dark:text-slate-300 list-decimal list-inside leading-relaxed">
-              <li><strong>למידת הבסיס כאן:</strong> קוראים פרק, מתנסים במעבדה החיה ועוברים ישר לסט התרגול התואם.</li>
-              <li><strong>מבחני עבר רשמיים:</strong> את כל מבחני העבר הרשמיים עם פתרונות מלאים מתרגלים באתר הקורס של <strong>האוניברסיטה הפתוחה</strong>.</li>
-              <li><strong>חיזוק ממוקד ל-95–100:</strong> בקורס העזר של ישי תקבלו הסברי וידאו בעברית לכל פרק + קובץ 6 העמודים המוכן לבחינה.</li>
-            </ol>
-          </div>
-          <div class="mt-4 pt-3 border-t border-emerald-200/70 dark:border-emerald-800/60 flex flex-wrap gap-2">
-            <button type="button" id="roadmapStartSimBtn" class="px-3.5 py-2 rounded-xl bg-navy-800 hover:bg-navy-900 text-white text-xs font-bold transition">הפעלת סימולטור בחינה (4×25)</button>
-            <a href="https://ishay-abakeev.github.io/courses/" target="_blank" rel="noopener noreferrer" class="px-3.5 py-2 rounded-xl bg-white dark:bg-slate-900 border border-emerald-300 dark:border-emerald-700 text-emerald-700 dark:text-emerald-300 text-xs font-bold hover:bg-emerald-50 transition">לקורס הווידאו המלא ↗</a>
-          </div>
-        </div>
-      </div>
-    </section>
-
     <!-- ==================== VIEW: SUMMARY ==================== -->
     <section id="view-summary" class="view-section hidden">
       <div class="flex flex-wrap items-center justify-between gap-3 mb-4">
@@ -395,8 +269,6 @@
           <p class="text-xs sm:text-sm text-slate-500 dark:text-slate-400 mt-0.5">7 פרקים + 9 מעבדות אינטראקטיביות (מעבדה בכל פרק)</p>
         </div>
         <div class="flex flex-wrap items-center gap-2">
-          <input id="chapterSearchInput" type="search" placeholder="חיפוש בפרקים..." class="w-44 sm:w-52 px-3 py-2 text-sm rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 focus:outline-none focus:ring-2 focus:ring-emerald-500/40" />
-          <a href="https://ishay-abakeev.github.io/python-20605/univeli_python_summary.pdf" download="univeli_python_summary.pdf" target="_blank" rel="noopener noreferrer" class="no-print inline-flex items-center gap-1.5 text-xs font-semibold px-3 py-2 rounded-xl bg-navy-800 hover:bg-navy-900 dark:bg-emerald-700 dark:hover:bg-emerald-600 text-white transition whitespace-nowrap shadow-xs">הורדת סיכום PDF (21 עמ׳) ↓</a>
           <button type="button" id="printSummaryBtn" class="no-print text-xs font-semibold px-3 py-2 rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 hover:bg-slate-100 dark:hover:bg-slate-800 transition">הדפסה 🖨️</button>
           <span id="summaryReadBadge" class="text-xs font-semibold px-3 py-2 rounded-xl bg-emerald-50 dark:bg-emerald-950/70 text-emerald-700 dark:text-emerald-300 border border-emerald-200/70 dark:border-emerald-800 whitespace-nowrap">0 / 7 נקראו</span>
         </div>
@@ -420,15 +292,10 @@
             <div class="px-3 py-2 text-xs font-bold text-slate-400">תוכן העניינים (7 פרקים)</div>
             <div id="chapterList" class="space-y-1"></div>
           </div>
-          <div class="no-print bg-emerald-50/70 dark:bg-emerald-950/30 rounded-2xl border border-emerald-200/80 dark:border-emerald-800/70 p-4 text-right">
-            <div class="text-xs font-bold text-slate-800 dark:text-slate-100 mb-1">רוצים את הסיכום כקובץ PDF להדפסה?</div>
-            <p class="text-xs text-slate-600 dark:text-slate-400 leading-relaxed mb-2.5">חוברת הסיכום המעוצבת של ישי (21 עמודים) — מסודרת לפי פרקים, עם קוד ודוגמאות.</p>
-            <a href="https://ishay-abakeev.github.io/python-20605/univeli_python_summary.pdf" download="univeli_python_summary.pdf" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 text-xs font-bold text-emerald-700 dark:text-emerald-300 hover:underline">הורדת Univeli Python Summary (PDF) ↓</a>
-          </div>
           <div class="hidden lg:block bg-white dark:bg-slate-900 rounded-2xl border border-slate-200/80 dark:border-slate-800 p-4 text-right">
             <div class="text-xs font-bold text-slate-800 dark:text-slate-200 mb-1">צריכים גם את קובץ 6 העמודים לבחינה?</div>
             <p class="text-xs text-slate-500 dark:text-slate-400 leading-relaxed mb-3">בקורס העזר המלא בווידאו תקבלו הסברים בעברית לכל פרק + קובץ העזר הממוקד (6 עמודים בדיוק) שמותר להכניס לבחינה.</p>
-            <a href="https://ishay-abakeev.github.io/courses/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 text-xs font-semibold text-emerald-700 dark:text-emerald-400 hover:underline">לפרטים על קורס העזר ↗</a>
+            <a href="https://ishay-abakeev.github.io/courses/?course=python&src=freehub-python" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 text-xs font-semibold text-emerald-700 dark:text-emerald-400 hover:underline">לפרטים על קורס העזר ↗</a>
           </div>
         </aside>
 
@@ -464,9 +331,6 @@
           <strong class="text-emerald-800 dark:text-emerald-300">איפה נמצאים מבחני העבר הרשמיים?</strong>
           את כל <strong>מבחני העבר הרשמיים עם הפתרונות המלאים</strong> תמצאו באתר הקורס של <strong>האוניברסיטה הפתוחה</strong>. כאן ריכזנו 50 שאלות תרגול מקוריות בסגנון הבחינה, ובקורס העזר של ישי תקבלו הסברי וידאו בעברית לכל פרק ואת קובץ העזר הממוקד (6 עמודים) לבחינה.
         </div>
-        <a href="https://ishay-abakeev.github.io/courses/" target="_blank" rel="noopener noreferrer" class="shrink-0 inline-flex items-center justify-center gap-1.5 px-4 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-semibold transition whitespace-nowrap shadow-xs">
-          <span>לקורס העזר בווידאו ↗</span>
-        </a>
       </div>
 
       <!-- Exam Simulator Bar (hidden until active) -->
@@ -486,7 +350,6 @@
       <div id="practiceFilterBar" class="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 p-4 mb-5 space-y-3">
         <div id="setPills" class="flex flex-wrap gap-1.5"></div>
         <div class="flex flex-wrap items-center gap-2 pt-2 border-t border-slate-100 dark:border-slate-800">
-          <input id="qSearchInput" type="search" placeholder="חיפוש חופשי בשאלות (למשל: חיפוש בינארי, super, מטריצה)..." class="flex-1 min-w-[200px] px-3 py-2 text-sm rounded-xl bg-slate-50 dark:bg-slate-800/80 border border-slate-200 dark:border-slate-700 focus:outline-none focus:ring-2 focus:ring-emerald-500/40" />
           <select id="qDiffFilter" class="px-3 py-2 text-xs font-semibold rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700">
             <option value="all">כל הרמות</option>
             <option value="בסיסי">בסיסי</option>
@@ -552,27 +415,11 @@
     <!-- ==================== VIEW: DOWNLOADS & COURSE ==================== -->
     <section id="view-downloads" class="view-section hidden space-y-6">
       <div>
-        <h1 class="text-2xl sm:text-3xl font-extrabold text-slate-900 dark:text-white">קבצי PDF וקורס העזר המלא</h1>
-        <p class="text-xs sm:text-sm text-slate-500 dark:text-slate-400 mt-0.5">הורדה ישירה של חוברת הסיכום החינמית + מידע על קורס הווידאו המלא וקובץ 6 העמודים לבחינה</p>
+        <h1 class="text-2xl sm:text-3xl font-extrabold text-slate-900 dark:text-white">הקורס המלא והדפסת סיכום</h1>
+        <p class="text-xs sm:text-sm text-slate-500 dark:text-slate-400 mt-0.5">הדפסה נקייה של הסיכום החינמי + קורס הווידאו המלא וקובץ 6 העמודים לבחינה</p>
       </div>
 
-      <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
-        <div class="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 p-6 flex flex-col justify-between">
-          <div>
-            <div class="flex items-center justify-between gap-2 mb-3">
-              <span class="text-xs font-semibold px-2.5 py-1 rounded-full bg-emerald-50 dark:bg-emerald-950/80 text-emerald-700 dark:text-emerald-300">חוברת של ישי אבקייב</span>
-              <span class="text-xs text-slate-400">PDF · 21 עמודים</span>
-            </div>
-            <h3 class="text-lg font-bold text-slate-900 dark:text-white mb-2">Univeli Python Summary – הסיכום החינמי המלא (PDF)</h3>
-            <p class="text-sm text-slate-600 dark:text-slate-400 leading-relaxed mb-5">
-              חוברת הסיכום החינמית המעוצבת של ישי (21 עמודים להדפסה): יסודות, Slicing, לולאות, מטריצות, חריגות, יעילות Big-O, חיפוש בינארי, שני מצביעים, רקורסיה ומחלקות OOP.
-            </p>
-          </div>
-          <a href="https://ishay-abakeev.github.io/python-20605/univeli_python_summary.pdf" download="univeli_python_summary.pdf" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 w-full py-2.5 px-4 rounded-xl bg-navy-700 hover:bg-navy-800 text-white text-sm font-semibold transition">
-            <span>הורדה ישירה: univeli_python_summary.pdf</span>
-            <span>↓</span>
-          </a>
-        </div>
+      <div class="grid grid-cols-1 gap-5 max-w-2xl">
 
         <div class="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 p-6 flex flex-col justify-between">
           <div>
@@ -591,49 +438,22 @@
         </div>
       </div>
 
-      <!-- Full Paid Course Comparison Box -->
+      <!-- Full Paid Course: short uniform card -->
       <div class="bg-white dark:bg-slate-900 rounded-2xl border border-emerald-200/80 dark:border-emerald-800/70 p-6 sm:p-8 shadow-xs">
-        <div class="mb-6">
-          <div class="text-xs font-semibold text-emerald-700 dark:text-emerald-400 mb-1">רוצים ללמוד עם הסברים מוקלטים בעברית + קובץ 6 העמודים לבחינה?</div>
-          <h2 class="text-xl sm:text-2xl font-extrabold text-slate-900 dark:text-white">קורס העזר המלא – תכנות וניתוח נתונים בפייתון (20605 / 20606)</h2>
-          <p class="text-sm text-slate-600 dark:text-slate-400 leading-relaxed mt-1.5">
-            האתר הזה פתוח וחינמי לכולם. אם תרצו ללמוד את כל הקורס בצורה מסודרת בווידאו בעברית ולהגיע לבחינה עם תבניות פתרון חדות — קורס העזר המלא מרכז הכול במקום אחד.
-          </p>
-        </div>
-
-        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-6 text-sm">
-          <div class="rounded-xl bg-slate-50 dark:bg-slate-800/50 border border-slate-200/80 dark:border-slate-700/70 p-5">
-            <div class="text-xs font-bold text-slate-500 dark:text-slate-400 mb-3">פתוח בחינם כאן באתר</div>
-            <ul class="space-y-2 text-slate-700 dark:text-slate-300 text-xs sm:text-sm">
-              <li class="flex items-start gap-2"><span class="text-emerald-600 font-bold">✓</span><span>סיכום כתוב מלא של 7 פרקים + 9 מעבדות אינטראקטיביות (מעבדה בכל פרק!) + מפת הקורס</span></li>
-              <li class="flex items-start gap-2"><span class="text-emerald-600 font-bold">✓</span><span>50 שאלות תרגול מקוריות עם פתרונות פייתון מלאים + סימולטור בחינה (4×25)</span></li>
-              <li class="flex items-start gap-2"><span class="text-emerald-600 font-bold">✓</span><span>100 כרטיסיות, בוחן מוכנות מהיר (10 שאלות), דף נוסחאות ומפת הכנה ב-7 שלבים</span></li>
-              <li class="flex items-start gap-2"><span class="text-emerald-600 font-bold">✓</span><span>חוברת הסיכום המעוצבת (21 עמודים, PDF) ו-3 שיעורי וידאו חינמיים (2 מיסודות + שיעור יעילות)</span></li>
-            </ul>
+        <div class="flex flex-wrap items-start justify-between gap-4 mb-4">
+          <div class="max-w-2xl">
+            <div class="text-xs font-semibold text-emerald-700 dark:text-emerald-400 mb-1">קורס העזר המלא בווידאו — בדרך ל-100</div>
+            <h2 class="text-xl sm:text-2xl font-extrabold text-slate-900 dark:text-white">פייתון 20605 / 20606: כל הפרקים בווידאו בעברית</h2>
+            <p class="text-sm text-slate-600 dark:text-slate-400 leading-relaxed mt-1.5">54 שיעורי וידאו (10.4 שעות), פתרון מלא של 4 מבחני אמת, קובץ עזר של 6 עמודים לבחינה וסיכומי PDF. גישה ללא הגבלת זמן, בלי מנוי.</p>
           </div>
-
-          <div class="rounded-xl bg-emerald-50/50 dark:bg-emerald-950/30 border border-emerald-200/80 dark:border-emerald-800/70 p-5">
-            <div class="text-xs font-bold text-emerald-700 dark:text-emerald-400 mb-3">קורס העזר המלא בווידאו – בדרך ל-100</div>
-            <ul class="space-y-2 text-slate-800 dark:text-slate-200 text-xs sm:text-sm">
-              <li class="flex items-start gap-2"><span class="text-emerald-600 font-bold">★</span><span><strong>כל פרקי הקורס מוסברים בווידאו בעברית פשוטה</strong> — מיסודות וטבלאות מעקב ועד יעילות, רקורסיה, OOP וניתוח נתונים (ממ״ן 15)</span></li>
-              <li class="flex items-start gap-2"><span class="text-emerald-600 font-bold">★</span><span><strong>קובץ עזר לבחינה בפייתון (6 עמודים ממוקדים בדיוק למגבלה)</strong> + סיכומים לפי נושאים ותבניות קוד מוכנות</span></li>
-              <li class="flex items-start gap-2"><span class="text-emerald-600 font-bold">★</span><span><strong>פירוק שיטתי צעד אחר צעד</strong> של תבניות הבחינה המכשילות, זיהוי מלכודות ועבודה נכונה עם טבלת מעקב</span></li>
-              <li class="flex items-start gap-2"><span class="text-emerald-600 font-bold">★</span><span><strong>גישה ישירה לדרייב בהנחה ישירה דרך ישי</strong> (ללא עמלת פלטפורמה) וצפייה חופשית בקצב שלך</span></li>
-            </ul>
+          <div class="text-center shrink-0">
+            <div class="text-3xl font-black text-slate-900 dark:text-white">349 ₪</div>
+            <div class="text-xs font-bold text-emerald-700 dark:text-emerald-400">תשלום חד-פעמי</div>
           </div>
         </div>
-
         <div class="flex flex-wrap items-center gap-3">
-          <a href="https://ishay-abakeev.github.io/courses/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-sm font-semibold transition shadow-xs">
-            <span>לעמוד הקורסים – בדרך ל-100</span>
-            <span>↗</span>
-          </a>
-          <a href="https://wa.me/972533400746?text=%D7%94%D7%99%D7%99%20%D7%99%D7%A9%D7%99%2C%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A4%D7%A8%D7%98%D7%99%D7%9D%20%D7%95%D7%94%D7%A0%D7%97%D7%94%20%D7%99%D7%A9%D7%99%D7%A8%D7%94%20%D7%A2%D7%9C%20%D7%A7%D7%95%D7%A8%D7%A1%20%D7%94%D7%A2%D7%96%D7%A8%20%D7%91%D7%A4%D7%99%D7%99%D7%AA%D7%95%D7%9F%2020605%2F20606" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-xl bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-800 dark:text-slate-100 text-sm font-semibold transition">
-            <span>הודעה לישי ב-WhatsApp (הנחה ישירה)</span>
-          </a>
-          <a href="https://www.univeli.com/course/python" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-1.5 px-4 py-2.5 rounded-xl border border-slate-200 dark:border-slate-700 hover:border-emerald-500 text-slate-600 dark:text-slate-300 text-sm font-semibold transition">
-            <span>צפייה גם ב-Univeli ↗</span>
-          </a>
+          <a href="https://wa.me/972533400746?text=%D7%94%D7%99%D7%99%20%D7%99%D7%A9%D7%99%2C%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%94%D7%A6%D7%98%D7%A8%D7%9D%20%D7%9C%D7%A7%D7%95%D7%A8%D7%A1%20%D7%94%D7%9E%D7%9C%D7%90%3A%20%D7%A4%D7%99%D7%99%D7%AA%D7%95%D7%9F%2020605%2F20606%20%E2%80%94%20349%20%E2%82%AA%20(src%3A%20freehub-python)" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-sm font-bold transition">להצטרפות בוואטסאפ (349 ₪) ↗</a>
+          <a href="https://ishay-abakeev.github.io/courses/?course=python&src=freehub-python" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-1.5 px-4 py-2.5 rounded-xl border border-slate-200 dark:border-slate-700 hover:border-emerald-500 text-slate-700 dark:text-slate-200 text-sm font-semibold transition">לפרטים באתר המרכזי ↗</a>
         </div>
       </div>
     </section>
@@ -646,69 +466,11 @@
     <div class="max-w-6xl mx-auto px-4 py-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-slate-500 dark:text-slate-400">
       <div>בדרך ל-100 · ישי אבקייב · אתר עזר ותרגול חינמי לפייתון 20605 / 20606 (אינו קורס הווידאו המלא ואינו אתר רשמי של האוניברסיטה הפתוחה).</div>
       <div class="flex items-center gap-4">
-        <a href="https://ishay-abakeev.github.io/courses/" target="_blank" rel="noopener noreferrer" class="hover:text-emerald-700 dark:hover:text-emerald-400 transition">אתר הקורסים</a>
+        <a href="https://ishay-abakeev.github.io/courses/?course=python&src=freehub-python" target="_blank" rel="noopener noreferrer" class="hover:text-emerald-700 dark:hover:text-emerald-400 transition">אתר הקורסים</a>
         <a href="https://wa.me/972533400746?text=%D7%94%D7%99%D7%99%20%D7%99%D7%A9%D7%99%2C%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A4%D7%A8%D7%98%D7%99%D7%9D%20%D7%95%D7%94%D7%A0%D7%97%D7%94%20%D7%99%D7%A9%D7%99%D7%A8%D7%94%20%D7%A2%D7%9C%20%D7%A7%D7%95%D7%A8%D7%A1%20%D7%94%D7%A2%D7%96%D7%A8%20%D7%91%D7%A4%D7%99%D7%99%D7%AA%D7%95%D7%9F%2020605%2F20606" target="_blank" rel="noopener noreferrer" class="hover:text-emerald-700 dark:hover:text-emerald-400 transition">WhatsApp</a>
       </div>
     </div>
   </footer>
-
-  <!-- ==================== MODAL: FORMULA SHEET ==================== -->
-  <div id="formulaModal" class="hidden fixed inset-0 z-50 bg-slate-950/60 backdrop-blur-xs flex items-center justify-center p-4">
-    <div class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 rounded-2xl max-w-3xl w-full max-h-[86vh] overflow-y-auto p-5 sm:p-6 shadow-xl">
-      <div class="flex items-center justify-between pb-3 mb-4 border-b border-slate-200 dark:border-slate-800">
-        <div>
-          <h3 class="text-lg font-extrabold text-slate-900 dark:text-white">דף נוסחאות וסיבוכיות מהיר — פייתון 20605 / 20606</h3>
-          <p class="text-xs text-slate-500">שליפה מיידית של סיבוכיות, אינדקסים, OOP ו-Pandas</p>
-        </div>
-        <button type="button" id="closeFormulaBtn" class="p-2 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800 text-slate-500 font-bold">✕</button>
-      </div>
-      <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs">
-        <div class="rounded-xl border border-slate-200 dark:border-slate-800 p-3.5 bg-slate-50 dark:bg-slate-800/50">
-          <div class="font-bold text-emerald-700 dark:text-emerald-400 mb-2">סיבוכיות פעולות נפוצות בפייתון</div>
-          <ul class="space-y-1 font-mono" dir="ltr">
-            <li>lst[i], lst.append(x), lst.pop() → O(1)</li>
-            <li>x in set / dict, d[k], s.add(x) → O(1) avg</li>
-            <li>x in list, lst.insert(0,x), lst.pop(0) → O(n)</li>
-            <li>lst[a:b] (len k) → O(k) time &amp; space</li>
-            <li>lst.sort() / sorted(lst) → O(n log n)</li>
-            <li>s += ch inside loop (n times) → O(n²)</li>
-          </ul>
-        </div>
-        <div class="rounded-xl border border-slate-200 dark:border-slate-800 p-3.5 bg-slate-50 dark:bg-slate-800/50">
-          <div class="font-bold text-sky-700 dark:text-sky-400 mb-2">אינדקסים במטריצה n×n ו-Slicing</div>
-          <ul class="space-y-1">
-            <li>אלכסון ראשי: <code dir="ltr">i == j</code> · אלכסון משני: <code dir="ltr">i + j == n - 1</code></li>
-            <li>מסגרת: <code dir="ltr">i in (0, R-1) or j in (0, C-1)</code></li>
-            <li>שכנים בטוח: <code dir="ltr">0 &lt;= ni &lt; R and 0 &lt;= nj &lt; C</code></li>
-            <li>היפוך מחרוזת/רשימה: <code dir="ltr">seq[::-1]</code></li>
-            <li>עותק עמוק למטריצה: <code dir="ltr">[row[:] for row in mat]</code></li>
-          </ul>
-        </div>
-        <div class="rounded-xl border border-slate-200 dark:border-slate-800 p-3.5 bg-slate-50 dark:bg-slate-800/50">
-          <div class="font-bold text-amber-700 dark:text-amber-400 mb-2">מתודות מיוחדות (OOP) וירושה</div>
-          <ul class="space-y-1 font-mono" dir="ltr">
-            <li>super().__init__(args)  # no self!</li>
-            <li>__str__(self) -&gt; str    # print(obj)</li>
-            <li>__repr__(self) -&gt; str   # print([obj])</li>
-            <li>__eq__(self, other) -&gt; bool</li>
-            <li>__lt__(self, other) -&gt; bool (sorted)</li>
-            <li>isinstance(obj, Parent) -&gt; True</li>
-          </ul>
-        </div>
-        <div class="rounded-xl border border-slate-200 dark:border-slate-800 p-3.5 bg-slate-50 dark:bg-slate-800/50">
-          <div class="font-bold text-purple-700 dark:text-purple-400 mb-2">NumPy &amp; Pandas מפתחות</div>
-          <ul class="space-y-1 font-mono" dir="ltr">
-            <li>axis=0 → per column | axis=1 → per row</li>
-            <li>df.loc[a:b]  → label, INCLUSIVE b</li>
-            <li>df.iloc[a:b] → pos, EXCLUSIVE b</li>
-            <li>df[(c1) &amp; (c2)]  # parens + &amp; / | / ~</li>
-            <li>df.groupby('k')['v'].agg(['mean','sum'])</li>
-            <li>pd.merge(a, b, on='id', how='left')</li>
-          </ul>
-        </div>
-      </div>
-    </div>
-  </div>
 
   <!-- ==================== MODAL: GLOBAL SEARCH ==================== -->
   <div id="searchModal" class="hidden fixed inset-0 z-50 bg-slate-950/60 backdrop-blur-xs flex items-start justify-center pt-16 p-4">
@@ -1586,6 +1348,7 @@
       wrap.querySelectorAll('.set-pill-btn').forEach(btn => {
         btn.addEventListener('click', () => {
           state.activeSet = btn.getAttribute('data-set-id');
+          state.globalQ = '';
           renderSetPills();
           renderQuestions();
         });
@@ -1598,7 +1361,7 @@
       if (badge) badge.textContent = `${state.solvedQuestions.length} / ${APP_DATA.questions.length} נפתרו`;
       if (!list) return;
 
-      const qTxt = (document.getElementById('qSearchInput')?.value || '').trim().toLowerCase();
+      const qTxt = (state.globalQ || document.getElementById('qSearchInput')?.value || '').trim().toLowerCase();
       const diff = document.getElementById('qDiffFilter')?.value || 'all';
       const status = document.getElementById('qStatusFilter')?.value || 'all';
 
@@ -1826,7 +1589,7 @@
           ` : ''}
           <div class="rounded-xl bg-emerald-50/70 dark:bg-emerald-950/30 border border-emerald-200 dark:border-emerald-800/70 p-4 mb-5 text-xs text-slate-700 dark:text-slate-200 leading-relaxed">
             <strong>רוצה לסגור פינה ל-95–100?</strong> בקורס העזר המלא בווידאו של ישי תקבל הסברים בעברית פשוטה לכל פרק ואת קובץ העזר הממוקד (6 עמודים) לבחינה (ואת מבחני העבר הרשמיים עם הפתרונות המלאים תוכל לתרגל במקביל מאתר הקורס של האוניברסיטה הפתוחה).
-            <a href="https://ishay-abakeev.github.io/courses/" target="_blank" rel="noopener noreferrer" class="font-bold text-emerald-700 dark:text-emerald-400 hover:underline mr-1">למעבר לאתר הקורס ↗</a>
+            <a href="https://ishay-abakeev.github.io/courses/?course=python&src=freehub-python" target="_blank" rel="noopener noreferrer" class="font-bold text-emerald-700 dark:text-emerald-400 hover:underline mr-1">למעבר לאתר הקורס ↗</a>
           </div>
           <div class="flex justify-center">
             <button type="button" id="rqRestartBtn" class="px-4 py-2 rounded-xl bg-navy-700 hover:bg-navy-800 text-white text-sm font-semibold transition">התחל בוחן מחדש</button>
@@ -1891,7 +1654,7 @@
       });
       APP_DATA.questions.forEach(item => {
         if ((item.title + ' ' + item.prompt + ' ' + item.topic).toLowerCase().includes(term)) {
-          hits.push({ kind: 'שאלה', title: item.title + ' (' + item.topic + ')', action: () => { if (state.simMode) exitSimulator(); switchView('exams'); document.getElementById('qSearchInput').value = q; state.activeSet = 'all'; renderSetPills(); renderQuestions(); } });
+          hits.push({ kind: 'שאלה', title: item.title + ' (' + item.topic + ')', action: () => { if (state.simMode) exitSimulator(); state.globalQ = q; state.activeSet = 'all'; switchView('exams'); renderSetPills(); renderQuestions(); } });
         }
       });
       APP_DATA.flashcards.forEach((f, idx) => {
@@ -1929,7 +1692,7 @@
       });
 
       // Summary listeners
-      document.getElementById('chapterSearchInput').addEventListener('input', (e) => renderChapterList(e.target.value));
+      document.getElementById('chapterSearchInput')?.addEventListener('input', (e) => renderChapterList(e.target.value));
       document.querySelectorAll('.radar-jump-btn').forEach(btn => {
         btn.addEventListener('click', () => openChapter(btn.getAttribute('data-radar-ch')));
       });
@@ -1953,7 +1716,7 @@
       document.getElementById('downloadsPrintBtn').addEventListener('click', () => { switchView('summary'); setTimeout(() => window.print(), 250); });
 
       // Exams listeners
-      document.getElementById('qSearchInput').addEventListener('input', renderQuestions);
+      document.getElementById('qSearchInput')?.addEventListener('input', renderQuestions);
       document.getElementById('qDiffFilter').addEventListener('change', renderQuestions);
       document.getElementById('qStatusFilter').addEventListener('change', renderQuestions);
       document.getElementById('startSimBtn').addEventListener('click', startSimulator);
@@ -2001,9 +1764,6 @@
       document.getElementById('closeSearchBtn').addEventListener('click', () => document.getElementById('searchModal').classList.add('hidden'));
       document.getElementById('globalSearchInput').addEventListener('input', (e) => runGlobalSearch(e.target.value));
 
-      document.getElementById('openFormulaBtn').addEventListener('click', () => document.getElementById('formulaModal').classList.remove('hidden'));
-      document.getElementById('closeFormulaBtn').addEventListener('click', () => document.getElementById('formulaModal').classList.add('hidden'));
-
       document.getElementById('openReadinessBtn').addEventListener('click', () => {
         rqIdx = 0; rqAnswers = [];
         document.getElementById('readinessModal').classList.remove('hidden');
@@ -2012,7 +1772,7 @@
       document.getElementById('closeReadinessBtn').addEventListener('click', () => document.getElementById('readinessModal').classList.add('hidden'));
 
       // Roadmap quick simulator button
-      document.getElementById('roadmapStartSimBtn').addEventListener('click', () => {
+      document.getElementById('roadmapStartSimBtn')?.addEventListener('click', () => {
         switchView('exams');
         startSimulator();
       });
@@ -2037,7 +1797,7 @@
       });
 
       // Backdrop click-to-close for all modals
-      ['searchModal', 'formulaModal', 'readinessModal', 'resetModal'].forEach(mid => {
+      ['searchModal', 'readinessModal', 'resetModal'].forEach(mid => {
         const el = document.getElementById(mid);
         if (el) el.addEventListener('click', (e) => { if (e.target === el) el.classList.add('hidden'); });
       });
@@ -2046,7 +1806,7 @@
         if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'k') { e.preventDefault(); openSearch(); }
         if (e.key === 'Escape') {
           document.getElementById('searchModal').classList.add('hidden');
-          document.getElementById('formulaModal').classList.add('hidden');
+          document.getElementById('formulaModal')?.classList.add('hidden');
           document.getElementById('readinessModal').classList.add('hidden');
           document.getElementById('resetModal').classList.add('hidden');
         }
